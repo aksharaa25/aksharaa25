@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hi, I'm Akshara 👋
 
-<!--
-**aksharaa25/aksharaa25** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### MCA Student | Aspiring Software Developer
 
-Here are some ideas to get you started:
+I'm an MCA student passionate about software development and building practical applications.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Currently pursuing MCA
+- Interested in Python, Django and Web Development
+- Learning Full Stack Development
+- Interested in solving real-world problems through technology
+
+### Technical Skills
+
+- **Programming:** Python, Java, C
+- **Web Technologies:** HTML, CSS, JavaScript
+- **Framework:** Django
+- **Database:** MySQL
+- **Tools:** Git, GitHub, VS Code
+
+### Projects
+
+- PTA Fund Management System
+- Turf Booking System
+- Inventory Management System
+
+### Connect With Me
+
+- GitHub: https://github.com/aksharaa25
